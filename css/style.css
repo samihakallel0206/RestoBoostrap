@@ -1,0 +1,30 @@
+* {
+    /* test css */
+  /* background-color: blue; */
+}
+
+#titre-hero{
+    color: white;
+}
+
+.div-hero{
+    height: 800px;
+    background: url("https://images.unsplash.com/photo-1670213545271-2eb6e752bf3c?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1470");
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+   
+
+}
+.carte{
+   transition: box-shadow 0.3ms ease;
+}
+.carte:hover{
+     box-shadow: -1px -1px 2px 0px;
+}
+input{
+width: 300px !important;
+}
